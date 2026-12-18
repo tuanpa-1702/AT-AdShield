@@ -8,39 +8,18 @@
   "condition": {
    "requestDomains": [
     "admicro.vn",
-    "ads-twitter.com",
-    "ads.linkedin.com",
-    "adsafeprotected.com",
     "adtima.vn",
-    "agkn.com",
     "ambientplatform.vn",
-    "analytics.tiktok.com",
-    "bat.bing.com",
-    "bluekai.com",
-    "chartbeat.com",
-    "clarity.ms",
-    "crwdcntrl.net",
-    "demdex.net",
-    "doubleverify.com",
+    "bugsnag.com",
     "eclick.vn",
-    "everesttech.net",
-    "exelator.com",
-    "eyeota.net",
-    "google-analytics.com",
-    "googletagmanager.com",
-    "hotjar.com",
+    "extmaps-api.yandex.net",
+    "getsentry.com",
     "imasdk.googleapis.com",
-    "krxd.net",
-    "mathtag.com",
-    "mixpanel.com",
-    "moatads.com",
-    "px.ads.linkedin.com",
-    "quantcount.com",
-    "quantserve.com",
-    "rlcdn.com",
-    "scorecardresearch.com",
-    "segment.io",
-    "tapad.com"
+    "ingest.sentry.io",
+    "raygun.io",
+    "rollbar.com",
+    "sentry-cdn.com",
+    "trackjs.com"
    ],
    "resourceTypes": [
     "sub_frame",
@@ -54,6 +33,20 @@
     "font",
     "websocket",
     "other"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/ads.js",
+   "resourceTypes": [
+    "script"
    ]
   }
  }

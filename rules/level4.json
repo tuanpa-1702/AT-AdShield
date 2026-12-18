@@ -34,7 +34,8 @@
     "font",
     "websocket",
     "other"
-   ]
+   ],
+   "domainType": "thirdParty"
   }
  }
 ]

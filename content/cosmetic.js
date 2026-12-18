@@ -32,6 +32,11 @@
         ".OUTBRAIN", "[data-widget-id^='outbrain']", ".trc_related_container",
         "[id*='_ad_container']", "[class*='ad-container']", ".advertisement",
         "[aria-label='Advertisement']", "[aria-label='Quảng cáo']",
+        // Classic ad / bait class names (EasyList generic)
+        ".textads", ".banner-ads", ".banner_ads", ".ad-unit", ".afs_ads",
+        ".ad-zone", ".ad-space", ".adsbox", ".adbox", ".AdBox", ".ADBox",
+        ".adbox-wrapper", ".adSocial", ".ad-banner", ".ad_banner", ".adBanner",
+        ".ad-slot", ".ad_slot", ".adslot", ".sponsor-ad", ".top-ad", ".sidebar-ad",
       ],
     },
     // Cấp 3: quảng bá, merch, banner dính
