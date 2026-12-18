@@ -9,6 +9,7 @@ const $ = (id) => document.getElementById(id);
 let state = { enabled: true, level: 2, paused: [], ytAds: 0 };
 let host = "";
 let tabId = null;
+const fmt = (n) => (n >= 10000 ? (n / 1000).toFixed(1) + "k" : String(n));
 
 function render() {
   document.body.classList.toggle("off", !state.enabled);
@@ -27,7 +28,7 @@ function render() {
   const paused = host && state.paused.includes(host);
   btn.textContent = paused ? "Đang tạm dừng – bật lại" : "Tạm dừng trên trang này";
   btn.classList.toggle("paused", !!paused);
-  $("ytAds").textContent = state.ytAds || 0;
+  $("ytAds").textContent = fmt(state.ytAds || 0);
 }
 
 async function init() {
@@ -37,10 +38,12 @@ async function init() {
     host = new URL(tab.url).hostname.replace(/^www\./, "");
     tabId = tab.id;
     try {
-      // Số trên badge do Chrome tự đếm (displayActionCountAsBadgeText)
-      const txt = await chrome.action.getBadgeText({ tabId });
-      $("blocked").textContent = txt || "0";
-    } catch (_) {}
+      // Đếm số request bị chặn trong tab này (cần quyền declarativeNetRequestFeedback)
+      const r = await chrome.declarativeNetRequest.getMatchedRules({ tabId });
+      $("blocked").textContent = fmt(r.rulesMatchedInfo.length);
+    } catch (_) {
+      $("blocked").textContent = "–";
+    }
   }
   render();
 }

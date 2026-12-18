@@ -50,6 +50,7 @@ The extension makes no network requests of its own, has no server, and collects 
 
 ## Permissions
 - `declarativeNetRequest` – block ad and tracker requests
+- `declarativeNetRequestFeedback` – lets the popup count blocked requests for the current tab
 - `storage` – keep your settings locally
 - `scripting` – register the YouTube script that must run before the page's own scripts
 - `tabs` – the popup reads the active tab to pause or resume the current site

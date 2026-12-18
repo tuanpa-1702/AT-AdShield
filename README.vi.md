@@ -31,6 +31,9 @@ Selector ẩn phần tử nằm trong `content/cosmetic.js`.
 - Nếu YouTube áp dụng quảng cáo ghép phía máy chủ (SSAI) cho tài khoản/khu vực của bạn, lớp 1–2 không có tác dụng, chỉ còn lớp 3 (tua nhanh).
 - Danh sách chặn tự soạn, nhỏ hơn nhiều so với EasyList/uBlock filters.
 
+## Quyền trình duyệt
+`declarativeNetRequest` (chặn request), `declarativeNetRequestFeedback` (đếm số request bị chặn trong tab, hiển thị ở popup), `storage` (lưu cài đặt), `scripting` (đăng ký script YouTube), `tabs` (tạm dừng theo trang), `<all_urls>` (áp dụng mọi trang).
+
 ## Quyền riêng tư
 Extension không gửi dữ liệu ra ngoài, không có máy chủ riêng, không phân tích hay theo dõi. Cài đặt (bật/tắt, cấp độ, danh sách trang tạm dừng, bộ đếm) chỉ lưu cục bộ bằng `chrome.storage.local`. Xem [PRIVACY.md](PRIVACY.md).
 

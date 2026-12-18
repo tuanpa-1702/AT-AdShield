@@ -11,7 +11,7 @@
     "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" }
   },
   "background": { "service_worker": "background.js" },
-  "permissions": ["declarativeNetRequest", "storage", "scripting", "tabs"],
+  "permissions": ["declarativeNetRequest", "declarativeNetRequestFeedback", "storage", "scripting", "tabs"],
   "host_permissions": ["<all_urls>"],
   "declarative_net_request": {
     "rule_resources": [
