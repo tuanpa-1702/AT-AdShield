@@ -1,0 +1,40 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "addthis.com",
+    "cdn.pushalert.co",
+    "connect.facebook.net",
+    "disqusads.com",
+    "intergient.com",
+    "izooto.com",
+    "newsmax.com",
+    "onesignal.com",
+    "platform.twitter.com",
+    "pushcrew.com",
+    "pushengage.com",
+    "sharethis.com",
+    "subscribers.com",
+    "zergnet.com"
+   ],
+   "resourceTypes": [
+    "sub_frame",
+    "script",
+    "image",
+    "xmlhttprequest",
+    "ping",
+    "media",
+    "object",
+    "stylesheet",
+    "font",
+    "websocket",
+    "other"
+   ]
+  }
+ }
+]

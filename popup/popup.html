@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="../icons/icon48.png" alt=""> <span>AT AdShield</span></div>
+    <label class="switch" title="Bật / tắt toàn bộ">
+      <input type="checkbox" id="enabled"><span class="knob"></span>
+    </label>
+  </header>
+
+  <section class="level-box" id="levelBox">
+    <div class="level-head">
+      <span>Mức độ chặn</span>
+      <strong id="levelName">Cân bằng</strong>
+    </div>
+    <input type="range" id="level" min="1" max="4" step="1" value="2" list="ticks">
+    <div class="ticks"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+    <div class="ticks labels"><span>Nhẹ</span><span>Cân bằng</span><span>Mạnh</span><span>Tối đa</span></div>
+    <p class="desc" id="levelDesc"></p>
+  </section>
+
+  <section class="site">
+    <div>
+      <div class="muted">Trang hiện tại</div>
+      <div id="host" class="host">—</div>
+    </div>
+    <button id="pauseBtn">Tạm dừng trên trang này</button>
+  </section>
+
+  <section class="stats">
+    <div><strong id="blocked">0</strong><span>yêu cầu bị chặn (tab này)</span></div>
+    <div><strong id="ytAds">0</strong><span>quảng cáo YouTube đã bỏ qua</span></div>
+  </section>
+
+  <footer>Đổi cấp độ có hiệu lực ngay; tải lại trang để áp dụng đầy đủ.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

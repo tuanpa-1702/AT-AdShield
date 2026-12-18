@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "AT AdShield",
+  "version": "1.0.0",
+  "description": "Chặn quảng cáo web và YouTube, 4 cấp độ chặn điều chỉnh bằng thanh trượt.",
+  "minimum_chrome_version": "111",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "AT AdShield",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" }
+  },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["declarativeNetRequest", "storage", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "level1", "enabled": true,  "path": "rules/level1.json" },
+      { "id": "level2", "enabled": true,  "path": "rules/level2.json" },
+      { "id": "level3", "enabled": false, "path": "rules/level3.json" },
+      { "id": "level4", "enabled": false, "path": "rules/level4.json" }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/cosmetic.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["https://*.youtube.com/*"],
+      "js": ["content/yt-isolated.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
